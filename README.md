@@ -34,7 +34,7 @@ A Mini-Python terá suporte aos seguintes recursos:
 
 ## Limitações
 
-Para manter o projeto dentro do escopo definido pelo professor, a Mini-Python não oferecerá suporte a:
+Para manter o projeto dentro do escopo definido, a Mini-Python não oferecerá suporte a:
 
 - Funções.
 - Vetores e matrizes.
